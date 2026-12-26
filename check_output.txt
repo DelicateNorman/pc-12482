@@ -1,0 +1,10 @@
+All circle, chord and quadratic-moment identities passed.
+Normal velocity, radius of curvature and both symmetries passed.
+Endpoint leading coefficients and nondegenerate Jacobian passed.
+Derivative factorization and endpoint curvatures passed.
+23 circle controls with both turning and middle reflection laws.
+delta 0.0001 normalized magnitude 1.832376286 2.961177216 max deviation from first variation 0.000404247
+delta -0.0001 normalized magnitude 1.832376286 2.961177216 max deviation from first variation 0.000404247
+delta 0.0000000000000000000001 normalized magnitude 1.832376225 2.961166529 max deviation from first variation 4.0421e-22
+delta -0.0000000000000000000001 normalized magnitude 1.832376225 2.961166529 max deviation from first variation 4.0421e-22
+92 perturbed middle-reflection failures and 16 finite-difference checks.
